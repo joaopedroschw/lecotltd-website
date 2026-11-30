@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LECOT LTD — UK Direct-to-Consumer E-Commerce &amp; Brand Operations</title>
+  <meta name="description" content="LECOT LTD (Company No. 17610946) is a UK Private Limited Company registered in England and Wales, operating direct-to-consumer e-commerce brands across the United Kingdom and Europe." />
+  <link rel="canonical" href="https://lecotltd.com" />
+
+  <!-- Google Fonts: Inter & JetBrains Mono for statutory numbers -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            navy: {
+              950: '#070D19',
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155',
+            },
+            cobalt: {
+              600: '#1E40AF',
+              700: '#1D4ED8',
+              800: '#1E3A8A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#F8FAFC] text-[#0F172A] font-sans antialiased selection:bg-[#1E40AF] selection:text-white">
+
+  <!-- =====================================================================
+       VERIFIED CORPORATE CONFIGURATION (LECOT LTD)
+       ===================================================================== -->
+  <script>
+    const COMPANY_CONFIG = {
+      legalName: "LECOT LTD",
+      crn: "17610946",
+      structure: "Private Limited Company (Limited by Shares), Companies Act 2006",
+      jurisdiction: "Registered in England and Wales, United Kingdom",
+      incorporationDate: "30 November 2026",
+      registeredOffice: "71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",
+      director: "João Pedro Schwingel Carada",
+      serviceAddress: "71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",
+      sicCode: "47910 — Retail Sale via Mail Order Houses or via Internet",
+      domainUrl: "https://lecotltd.com",
+      domainDisplay: "lecotltd.com",
+      contactEmail: "contact@lecotltd.com"
+    };
+  </script>
+
+  <!-- Toast Notification Banner (Replaces alert() for copy/form actions) -->
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="bg-[#0F172A] text-white border border-slate-700 px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 text-sm font-medium">
+      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+      </svg>
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- 1. Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-[#E2E8F0]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand Identity with Clean SVG Geometric Monogram -->
+      <a href="#overview" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-xl bg-[#0F172A] text-white flex items-center justify-center shadow-sm group-hover:bg-[#1E40AF] transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 4V17.5C5 18.8807 6.11929 20 7.5 20H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M10.5 4V13.5C10.5 14.0523 10.9477 14.5 11.5 14.5H19" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="17.5" cy="7.5" r="2" fill="currentColor" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-bold text-[#0F172A] text-sm sm:text-base tracking-tight block leading-none" data-bind="legalName">LECOT LTD</span>
+          <span class="text-[11px] font-mono text-slate-500 tracking-wide uppercase mt-0.5 block">UK CRN <span data-bind="crn">17610946</span></span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#overview" class="hover:text-[#0F172A] transition-colors">Overview</a>
+        <a href="#operations" class="hover:text-[#0F172A] transition-colors">Operations</a>
+        <a href="#registry" class="hover:text-[#0F172A] transition-colors">Corporate Registry</a>
+        <a href="#governance" class="hover:text-[#0F172A] transition-colors">Governance &amp; Compliance</a>
+        <a href="#contact" class="hover:text-[#0F172A] transition-colors">Contact</a>
+      </nav>
+
+      <!-- Direct Email Pill Button & Mobile Menu Toggle -->
+      <div class="flex items-center gap-2.5">
+        <a href="mailto:contact@lecotltd.com" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-[#1E40AF] text-[#0F172A] hover:text-white border border-[#E2E8F0] hover:border-[#1E40AF] text-xs font-medium transition-colors">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          <span data-bind="contactEmail">contact@lecotltd.com</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation" class="lg:hidden p-2.5 rounded-xl text-slate-600 hover:text-[#0F172A] hover:bg-slate-100 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-[#E2E8F0] px-4 pt-2 pb-4 space-y-1.5">
+      <a href="#overview" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Overview</a>
+      <a href="#operations" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Operations</a>
+      <a href="#registry" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Corporate Registry</a>
+      <a href="#governance" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Governance &amp; Compliance</a>
+      <a href="#contact" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Contact</a>
+      <div class="pt-2">
+        <a href="mailto:contact@lecotltd.com" class="block w-full text-center px-4 py-2.5 rounded-xl bg-[#0F172A] text-white text-xs font-semibold">
+          contact@lecotltd.com
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section id="overview" class="relative bg-white border-b border-[#E2E8F0] overflow-hidden">
+      <!-- Subtle architectural grid backdrop -->
+      <div class="absolute inset-0 opacity-[0.35] pointer-events-none" style="background-image: linear-gradient(to right, #E2E8F0 1px, transparent 1px), linear-gradient(to bottom, #E2E8F0 1px, transparent 1px); background-size: 48px 48px;"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-white/40 via-white/85 to-white pointer-events-none"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <div class="max-w-3xl">
+          <!-- Statutory Badges -->
+          <div class="flex flex-wrap items-center gap-2 mb-6">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-medium">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+              England &amp; Wales
+            </span>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-slate-100 border border-[#E2E8F0] text-[#0F172A] font-mono text-xs font-medium">
+              CRN 17610946
+            </span>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#1E40AF] text-xs font-medium">
+              Est. November 2026
+            </span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-[#0F172A] leading-[1.15] mb-6">
+            Building &amp; Scaling Direct-to-Consumer E-Commerce Brands Across the UK &amp; Europe
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl">
+            <strong class="font-semibold text-[#0F172A]">LECOT LTD</strong> is a UK-registered digital retail and brand management holding entity. We develop, source, and operate consumer-focused online storefronts delivering vetted everyday goods across the United Kingdom and European Economic Area.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3.5">
+            <a href="#registry" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#1E40AF] hover:bg-[#1E3A8A] text-white font-semibold text-sm transition-colors shadow-sm">
+              <span>Corporate Registry</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+              </svg>
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 border border-[#E2E8F0] text-[#0F172A] font-semibold text-sm transition-colors shadow-sm">
+              Contact Corporate Team
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Core Operations / Business Model Section -->
+    <section id="operations" class="py-16 sm:py-24 bg-[#F8FAFC] border-b border-[#E2E8F0]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-semibold uppercase tracking-widest text-[#1E40AF] block mb-2">Business Model</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight mb-3">
+            Core Operations &amp; Commercial Scope
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Operating under UK SIC <span class="font-mono text-xs bg-white border border-[#E2E8F0] px-1.5 py-0.5 rounded text-[#0F172A]">47910</span>, LECOT LTD oversees the end-to-end commercial infrastructure of dedicated consumer e-commerce brands.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Card 1: D2C E-Commerce -->
+          <div class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-sm hover:border-slate-300 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 text-[#1E40AF] flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72m-13.5 8.65h3.75a.75.75 0 00.75-.75V13.5a.75.75 0 00-.75-.75H6.75a.75.75 0 00-.75.75v3.75c0 .415.336.75.75.75z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-[#0F172A] mb-2.5">Direct-to-Consumer (D2C) E-Commerce</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Operating specialized online storefronts and consumer brands serving customers across the United Kingdom and European Economic Area with localized multi-currency checkout and dedicated customer care.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-500">
+              <span>UK &amp; EEA Retail</span>
+              <span class="font-mono text-[#1E40AF]">01</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Product Curation & Supply Chain -->
+          <div class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-sm hover:border-slate-300 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 text-[#1E40AF] flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-[#0F172A] mb-2.5">Product Curation &amp; Supply Chain</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Vetted supplier partnerships, pre-shipment quality assurance, regulatory product documentation, and tracked cross-border fulfillment logistics to ensure reliable end-customer delivery.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-500">
+              <span>Vetted Logistics</span>
+              <span class="font-mono text-[#1E40AF]">02</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Digital Brand Growth & Compliance -->
+          <div class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-sm hover:border-slate-300 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 text-[#1E40AF] flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-[#0F172A] mb-2.5">Digital Brand Growth &amp; Compliance</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Data-driven customer acquisition, strict EU/UK consumer protection and distance-selling compliance, clear refund policies, and transparent payment processing operations.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-500">
+              <span>UK &amp; EU Standards</span>
+              <span class="font-mono text-[#1E40AF]">03</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Official Corporate Registry & Statutory Details Card -->
+    <section id="registry" class="py-16 sm:py-24 bg-white border-b border-[#E2E8F0]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-widest text-[#1E40AF] block mb-2">Companies House Record</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight">
+              Official Corporate Registry &amp; Statutory Details
+            </h2>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-medium">
+            <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+            Active &bull; Incorporated 30 November 2026
+          </div>
+        </div>
+
+        <!-- Structured Statutory Grid -->
+        <div class="bg-white border border-[#E2E8F0] rounded-2xl shadow-sm overflow-hidden">
+          <div class="bg-[#0F172A] text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" />
+              </svg>
+              <span class="text-xs font-semibold uppercase tracking-wider">Statutory Trading Disclosure (Companies Act 2006)</span>
+            </div>
+            <span class="text-xs font-mono text-slate-300">Registrar of Companies for England and Wales</span>
+          </div>
+
+          <dl class="divide-y divide-[#E2E8F0]">
+            <!-- Row 1: Legal Entity Name & CRN -->
+            <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#E2E8F0]">
+              <div class="p-5 sm:p-6">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Legal Entity Name</dt>
+                <dd class="text-base font-bold text-[#0F172A]" data-bind="legalName">LECOT LTD</dd>
+              </div>
+
+              <div class="p-5 sm:p-6 flex items-center justify-between gap-4">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Company Registration Number (CRN)</dt>
+                  <dd class="text-base font-mono font-semibold text-[#0F172A]" data-bind="crn">17610946</dd>
+                </div>
+                <button type="button" onclick="copyText('17610946', 'Company Number (17610946) copied')" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-100 hover:bg-[#1E40AF] text-slate-700 hover:text-white border border-[#E2E8F0] hover:border-[#1E40AF] text-xs font-medium transition-colors flex-shrink-0" title="Copy Company Number">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+                  </svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Row 2: Incorporation Date & Jurisdiction -->
+            <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#E2E8F0]">
+              <div class="p-5 sm:p-6">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Date of Incorporation</dt>
+                <dd class="text-sm sm:text-base font-medium text-[#0F172A]" data-bind="incorporationDate">30 November 2026</dd>
+              </div>
+
+              <div class="p-5 sm:p-6">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Jurisdiction</dt>
+                <dd class="text-sm sm:text-base font-medium text-[#0F172A]" data-bind="jurisdiction">Registered in England and Wales, United Kingdom</dd>
+              </div>
+            </div>
+
+            <!-- Row 3: Entity Type & Primary SIC -->
+            <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#E2E8F0]">
+              <div class="p-5 sm:p-6">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Company Structure</dt>
+                <dd class="text-sm sm:text-base font-medium text-[#0F172A]" data-bind="structure">Private Limited Company (Limited by Shares), Companies Act 2006</dd>
+              </div>
+
+              <div class="p-5 sm:p-6">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Nature of Business (UK SIC)</dt>
+                <dd class="text-sm sm:text-base font-medium text-[#0F172A]" data-bind="sicCode">47910 — Retail Sale via Mail Order Houses or via Internet</dd>
+              </div>
+            </div>
+
+            <!-- Row 4: Registered Office Address (Full Width with Copy) -->
+            <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#F8FAFC]/60">
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Registered Office Address</dt>
+                <dd class="text-sm sm:text-base font-semibold text-[#0F172A]" data-bind="registeredOffice">
+                  71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom
+                </dd>
+              </div>
+              <button type="button" onclick="copyText('71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom', 'Registered Office address copied')" class="self-start sm:self-center inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white hover:bg-[#1E40AF] text-slate-700 hover:text-white border border-[#E2E8F0] hover:border-[#1E40AF] text-xs font-medium transition-colors flex-shrink-0" title="Copy Registered Office Address">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+                </svg>
+                <span>Copy Address</span>
+              </button>
+            </div>
+
+            <!-- Row 5: Statutory Director & Official Corporate Contact -->
+            <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#E2E8F0]">
+              <div class="p-5 sm:p-6">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Statutory Director</dt>
+                <dd class="text-sm sm:text-base font-semibold text-[#0F172A]" data-bind="director">João Pedro Schwingel Carada</dd>
+                <p class="text-xs text-slate-500 mt-1">Service Address: <span data-bind="serviceAddress">71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom</span></p>
+              </div>
+
+              <div class="p-5 sm:p-6 flex items-center justify-between gap-4">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Official Corporate Email</dt>
+                  <dd>
+                    <a href="mailto:contact@lecotltd.com" class="text-sm sm:text-base font-semibold text-[#1E40AF] hover:underline" data-bind="contactEmail">contact@lecotltd.com</a>
+                  </dd>
+                  <p class="text-xs text-slate-500 mt-1">Domain: <span class="font-mono" data-bind="domainDisplay">lecotltd.com</span></p>
+                </div>
+                <button type="button" onclick="copyText('contact@lecotltd.com', 'Corporate email copied')" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-100 hover:bg-[#1E40AF] text-slate-700 hover:text-white border border-[#E2E8F0] hover:border-[#1E40AF] text-xs font-medium transition-colors flex-shrink-0" title="Copy Corporate Email">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+                  </svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Governance & Compliance Overview Section -->
+    <section id="governance" class="py-16 sm:py-20 bg-[#F8FAFC] border-b border-[#E2E8F0]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-[#0F172A] text-white rounded-2xl p-6 sm:p-10 lg:p-12 shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-blue-400 block mb-2">Governance &amp; Compliance</span>
+              <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-4">
+                Regulatory Accountability &amp; Consumer Protection
+              </h2>
+              <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">
+                LECOT LTD maintains structured corporate governance under the Companies Act 2006. Every retail storefront operated under our holding structure adheres to strict UK and European statutory consumer standards.
+              </p>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" onclick="openModal('privacy-modal')" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-white transition-colors">
+                  Read UK &amp; EU GDPR Policy
+                </button>
+                <button type="button" onclick="openModal('terms-modal')" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-white transition-colors">
+                  Read Terms of Business
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-slate-800/75 border border-slate-700/80 rounded-xl p-5">
+                <h3 class="text-sm font-bold text-white mb-1.5">Data Protection (GDPR)</h3>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  Full adherence to UK GDPR, the Data Protection Act 2018, and EU Regulation 2016/679 across all customer and supplier workflows.
+                </p>
+              </div>
+
+              <div class="bg-slate-800/75 border border-slate-700/80 rounded-xl p-5">
+                <h3 class="text-sm font-bold text-white mb-1.5">Consumer Rights Compliance</h3>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  Clear pre-contractual disclosures, 14-day statutory cooling-off rights, and transparent delivery timelines under UK &amp; EU consumer law.
+                </p>
+              </div>
+
+              <div class="bg-slate-800/75 border border-slate-700/80 rounded-xl p-5">
+                <h3 class="text-sm font-bold text-white mb-1.5">Payment &amp; AML Integrity</h3>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  PCI-DSS compliant payment gateways, segregated corporate banking, and strict Know-Your-Supplier (KYS) onboarding protocols.
+                </p>
+              </div>
+
+              <div class="bg-slate-800/75 border border-slate-700/80 rounded-xl p-5">
+                <h3 class="text-sm font-bold text-white mb-1.5">Product Safety Standards</h3>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  Verification of applicable UKCA / CE markings, labeling accuracy, and responsible person documentation prior to commercial launch.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact & Commercial Inquiries Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-semibold uppercase tracking-widest text-[#1E40AF] block mb-2">Direct Communication</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight mb-3">
+            Contact &amp; Commercial Inquiries
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+            For banking compliance verification, supplier onboarding, logistics partnerships, or customer support escalations, contact LECOT LTD directly below.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+          <!-- Left Column: Direct Corporate Email Card & Registered Office Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <!-- Direct Corporate Email Card -->
+            <div class="bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-6 shadow-sm">
+              <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 text-[#1E40AF] flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 block">Official Corporate Email</span>
+                  <p class="text-base font-bold text-[#0F172A]" data-bind="contactEmail">contact@lecotltd.com</p>
+                </div>
+              </div>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                Monitored by our corporate administration team for compliance, banking, supplier, and brand support correspondence.
+              </p>
+              <div class="flex flex-wrap gap-2.5">
+                <a href="mailto:contact@lecotltd.com" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#1E40AF] hover:bg-[#1E3A8A] text-white text-xs font-semibold transition-colors">
+                  <span>Email Directly</span>
+                </a>
+                <button type="button" onclick="copyText('contact@lecotltd.com', 'contact@lecotltd.com copied')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white hover:bg-slate-100 text-[#0F172A] border border-[#E2E8F0] text-xs font-semibold transition-colors">
+                  <span>Copy Email</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Registered Office Card -->
+            <div class="bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-6 shadow-sm">
+              <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 text-[#1E40AF] flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 block">UK Registered Office</span>
+                  <p class="text-sm font-bold text-[#0F172A]">Covent Garden, London</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-700 font-medium leading-relaxed mb-4" data-bind="registeredOffice">
+                71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom
+              </p>
+              <button type="button" onclick="copyText('71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom', 'Registered Office address copied')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white hover:bg-slate-100 text-[#0F172A] border border-[#E2E8F0] text-xs font-semibold transition-colors">
+                <span>Copy Statutory Address</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Static-Friendly Commercial Inquiry Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-sm">
+              <h3 class="text-lg font-bold text-[#0F172A] mb-1">Send a Commercial Inquiry</h3>
+              <p class="text-xs text-slate-500 mb-6">Complete the fields below to prepare a pre-formatted corporate inquiry to <span class="font-medium text-[#0F172A]">contact@lecotltd.com</span>.</p>
+
+              <form id="inquiry-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inq-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Full Name *</label>
+                    <input type="text" id="inq-name" name="name" required placeholder="Alex Morgan" class="w-full px-4 py-2.5 rounded-xl bg-white border border-[#E2E8F0] text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#1E40AF] focus:border-transparent" />
+                  </div>
+                  <div>
+                    <label for="inq-org" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Organization / Company</label>
+                    <input type="text" id="inq-org" name="organization" placeholder="Acme Logistics Ltd" class="w-full px-4 py-2.5 rounded-xl bg-white border border-[#E2E8F0] text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#1E40AF] focus:border-transparent" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inq-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Business Email *</label>
+                    <input type="email" id="inq-email" name="email" required placeholder="alex@company.com" class="w-full px-4 py-2.5 rounded-xl bg-white border border-[#E2E8F0] text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#1E40AF] focus:border-transparent" />
+                  </div>
+                  <div>
+                    <label for="inq-subject" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Subject *</label>
+                    <select id="inq-subject" name="subject" class="w-full px-4 py-2.5 rounded-xl bg-white border border-[#E2E8F0] text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#1E40AF] focus:border-transparent">
+                      <option value="Banking / KYB Compliance Verification">Banking / KYB Compliance Verification</option>
+                      <option value="Supplier / Manufacturing Partnership">Supplier / Manufacturing Partnership</option>
+                      <option value="Logistics & 3PL Fulfillment">Logistics &amp; 3PL Fulfillment</option>
+                      <option value="Brand & Customer Support">Brand &amp; Customer Support</option>
+                      <option value="General Corporate Inquiry">General Corporate Inquiry</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="inq-message" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Message *</label>
+                  <textarea id="inq-message" name="message" rows="4" required placeholder="Please provide details regarding your inquiry..." class="w-full px-4 py-2.5 rounded-xl bg-white border border-[#E2E8F0] text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#1E40AF] focus:border-transparent"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#0F172A] hover:bg-[#1E40AF] text-white font-semibold text-sm transition-colors shadow-sm">
+                    <span>Prepare &amp; Send Inquiry</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                    </svg>
+                  </button>
+                  <span class="text-xs text-slate-500">Opens your email client or provides direct copyable text.</span>
+                </div>
+
+                <!-- Inline Confirmation & Fallback Box -->
+                <div id="form-confirmation" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950 text-sm space-y-2">
+                  <div class="flex items-center gap-2 font-semibold text-emerald-800">
+                    <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                    </svg>
+                    <span>Inquiry Draft Ready for contact@lecotltd.com</span>
+                  </div>
+                  <p class="text-xs text-emerald-900 leading-relaxed">
+                    Your email client has been triggered with your formatted inquiry. If your browser does not have a default mail app configured, you can copy your formatted inquiry below and send it directly to <strong>contact@lecotltd.com</strong>.
+                  </p>
+                  <div class="pt-1">
+                    <button type="button" id="copy-draft-btn" class="px-3 py-1.5 rounded-lg bg-white border border-emerald-300 text-emerald-900 hover:bg-emerald-100 text-xs font-semibold transition-colors">
+                      Copy Formatted Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Statutory Footer -->
+  <footer class="bg-[#0F172A] text-slate-300 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 pb-8 border-b border-slate-800">
+        <div class="max-w-2xl">
+          <div class="flex items-center gap-2.5 mb-3">
+            <span class="text-white font-bold text-base tracking-tight">LECOT LTD</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px] text-slate-300">CRN 17610946</span>
+          </div>
+          <!-- Required UK Companies Act 2006 Trading Disclosure -->
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            LECOT LTD is a private limited company registered in England and Wales under Company Number 17610946. Registered Office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-5 text-xs font-semibold">
+          <button type="button" onclick="openModal('privacy-modal')" class="text-slate-300 hover:text-white transition-colors">Privacy Policy (UK &amp; EU GDPR)</button>
+          <button type="button" onclick="openModal('terms-modal')" class="text-slate-300 hover:text-white transition-colors">Terms of Business</button>
+          <a href="#registry" class="text-slate-300 hover:text-white transition-colors">Statutory Details</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="current-year">2026</span> LECOT LTD. All rights reserved.</p>
+        <p class="font-mono">https://lecotltd.com &bull; contact@lecotltd.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Modal 1: Privacy Policy (UK & EU GDPR) -->
+  <div id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white border border-[#E2E8F0] rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 bg-[#F8FAFC] border-b border-[#E2E8F0]">
+        <div>
+          <h3 id="privacy-modal-title" class="text-base sm:text-lg font-bold text-[#0F172A]">Privacy Policy (UK &amp; EU GDPR)</h3>
+          <p class="text-xs text-slate-500">LECOT LTD &bull; Company No. 17610946 &bull; Effective 30 November 2026</p>
+        </div>
+        <button type="button" onclick="closeModal('privacy-modal')" aria-label="Close Privacy Policy" class="w-8 h-8 rounded-lg flex items-center justify-center text-slate-500 hover:bg-slate-200 hover:text-[#0F172A] text-lg font-semibold transition-colors">&times;</button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-4 text-sm text-slate-600 leading-relaxed">
+        <p>
+          <strong class="text-[#0F172A]">1. Data Controller Identity:</strong> This Privacy Policy governs the processing of personal data by <strong class="text-[#0F172A]">LECOT LTD</strong> (Company Number <span class="font-mono">17610946</span>), a private limited company registered in England and Wales with its registered office at 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom ("we", "us", or "our").
+        </p>
+        <p>
+          <strong class="text-[#0F172A]">2. Regulatory Framework:</strong> We process personal data in strict compliance with the UK General Data Protection Regulation (UK GDPR), the Data Protection Act 2018, and, where applicable to European Economic Area (EEA) data subjects, Regulation (EU) 2016/679 (EU GDPR).
+        </p>
+        <p>
+          <strong class="text-[#0F172A]">3. Categories of Data Processed:</strong> When you contact us via <span class="font-medium text-[#0F172A]">contact@lecotltd.com</span> or our commercial inquiry form, we collect only the business contact details you voluntarily submit (name, organization, email address, and inquiry content). This static corporate website does not deploy invasive third-party advertising trackers.
+        </p>
+        <p>
+          <strong class="text-[#0F172A]">4. Lawful Basis &amp; Retention:</strong> Personal data is processed under Article 6(1)(b) (pre-contractual steps at your request) and Article 6(1)(f) (legitimate business administration and compliance record-keeping). Correspondence is retained only for as long as necessary to resolve your inquiry or satisfy statutory accounting and corporate governance obligations.
+        </p>
+        <p>
+          <strong class="text-[#0F172A]">5. Your Data Subject Rights:</strong> Under UK and EU GDPR, you have the right to request access to, rectification of, or erasure of your personal data, as well as the right to restrict or object to processing. To exercise these rights, contact our Data Protection lead at <a href="mailto:contact@lecotltd.com" class="text-[#1E40AF] font-medium hover:underline">contact@lecotltd.com</a> or by post at our London registered office.
+        </p>
+      </div>
+
+      <div class="px-6 py-4 bg-[#F8FAFC] border-t border-[#E2E8F0] flex justify-end">
+        <button type="button" onclick="closeModal('privacy-modal')" class="px-5 py-2.5 rounded-xl bg-[#0F172A] hover:bg-[#1E40AF] text-white text-xs font-semibold transition-colors">Close Policy</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Modal 2: Terms of Business -->
+  <div id="terms-modal" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white border border-[#E2E8F0] rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 bg-[#F8FAFC] border-b border-[#E2E8F0]">
+        <div>
+          <h3 id="terms-modal-title" class="text-base sm:text-lg font-bold text-[#0F172A]">Terms of Business &amp; Website Use</h3>
+          <p class="text-xs text-slate-500">LECOT LTD &bull; Company No. 17610946 &bull; England &amp; Wales</p>
+        </div>
+        <button type="button" onclick="closeModal('terms-modal')" aria-label="Close Terms of Business" class="w-8 h-8 rounded-lg flex items-center justify-center text-slate-500 hover:bg-slate-200 hover:text-[#0F172A] text-lg font-semibold transition-colors">&times;</button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-4 text-sm text-slate-600 leading-relaxed">
+        <p>
+          <strong class="text-[#0F172A]">1. Corporate Scope:</strong> This corporate portal (<span class="font-mono text-xs">https://lecotltd.com</span>) is owned and operated by <strong class="text-[#0F172A]">LECOT LTD</strong>, incorporated in England and Wales on 30 November 2026 under Company Number <span class="font-mono">17610946</span>, with its registered office at 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom.
+        </p>
+        <p>
+          <strong class="text-[#0F172A]">2. Purpose of Corporate Website:</strong> Information published on this domain provides statutory disclosures, governance summaries, and corporate contact channels for banking institutions, payment processors, logistics partners, and suppliers. Individual direct-to-consumer retail storefronts operated by LECOT LTD publish their own dedicated Terms of Sale, Shipping Policies, and Statutory Returns Procedures at checkout.
+        </p>
+        <p>
+          <strong class="text-[#0F172A]">3. Commercial &amp; Supplier Engagements:</strong> All supplier, manufacturing, and third-party logistics agreements entered into by LECOT LTD are subject to formal written purchase orders or service agreements executed by an authorized statutory director of the company.
+        </p>
+        <p>
+          <strong class="text-[#0F172A]">4. Intellectual Property:</strong> The LECOT LTD corporate name, geometric monogram, website architecture, and text content are the exclusive property of LECOT LTD and may not be reproduced or distributed without prior written authorization.
+        </p>
+        <p>
+          <strong class="text-[#0F172A]">5. Governing Law &amp; Jurisdiction:</strong> These Terms of Business and any non-contractual obligations arising out of or in connection with them are governed by and construed in accordance with the laws of England and Wales, and the courts of England and Wales shall have exclusive jurisdiction.
+        </p>
+      </div>
+
+      <div class="px-6 py-4 bg-[#F8FAFC] border-t border-[#E2E8F0] flex justify-end">
+        <button type="button" onclick="closeModal('terms-modal')" class="px-5 py-2.5 rounded-xl bg-[#0F172A] hover:bg-[#1E40AF] text-white text-xs font-semibold transition-colors">Close Terms</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Script: Config Binding, One-Click Copy, Modals, and Mailto Inquiry Handler -->
+  <script>
+    let toastTimeout = null;
+    let lastFormattedDraft = "";
+
+    function showToast(message) {
+      const toast = document.getElementById('toast-notification');
+      const toastMsg = document.getElementById('toast-message');
+      if (!toast || !toastMsg) return;
+
+      toastMsg.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2800);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(label || 'Copied to clipboard');
+        }).catch(() => {
+          fallbackCopyText(text, label);
+        });
+      } else {
+        fallbackCopyText(text, label);
+      }
+    }
+
+    function fallbackCopyText(text, label) {
+      const textArea = document.createElement('textarea');
+      textArea.value = text;
+      textArea.style.position = 'fixed';
+      textArea.style.left = '-9999px';
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        showToast(label || 'Copied to clipboard');
+      } catch (err) {
+        showToast('Unable to copy automatically');
+      }
+      document.body.removeChild(textArea);
+    }
+
+    function openModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) {
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) {
+        modal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Bind COMPANY_CONFIG values across any data-bind elements
+      document.querySelectorAll('[data-bind]').forEach(el => {
+        const key = el.getAttribute('data-bind');
+        if (COMPANY_CONFIG[key]) {
+          el.textContent = COMPANY_CONFIG[key];
+        }
+      });
+
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = Math.max(2026, new Date().getFullYear());
+      }
+
+      // Mobile Menu Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      // Close modals on backdrop click or Escape key
+      ['privacy-modal', 'terms-modal'].forEach(modalId => {
+        const modal = document.getElementById(modalId);
+        if (modal) {
+          modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal(modalId);
+          });
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeModal('privacy-modal');
+          closeModal('terms-modal');
+        }
+      });
+
+      // Static-Friendly Commercial Inquiry Form Handler
+      const form = document.getElementById('inquiry-form');
+      const confirmationBox = document.getElementById('form-confirmation');
+      const copyDraftBtn = document.getElementById('copy-draft-btn');
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('inq-name').value.trim();
+          const org = document.getElementById('inq-org').value.trim() || 'N/A';
+          const email = document.getElementById('inq-email').value.trim();
+          const subject = document.getElementById('inq-subject').value;
+          const message = document.getElementById('inq-message').value.trim();
+
+          lastFormattedDraft = [
+            `To: ${COMPANY_CONFIG.contactEmail}`,
+            `Subject: [LECOT LTD Inquiry] ${subject} — ${name}`,
+            ``,
+            `Name: ${name}`,
+            `Organization: ${org}`,
+            `Reply Email: ${email}`,
+            `Category: ${subject}`,
+            ``,
+            `Message:`,
+            message
+          ].join('\n');
+
+          const mailtoSubject = encodeURIComponent(`[LECOT LTD] ${subject} — ${name}`);
+          const mailtoBody = encodeURIComponent(
+            `Name: ${name}\nOrganization: ${org}\nReply Email: ${email}\nCategory: ${subject}\n\nMessage:\n${message}`
+          );
+
+          confirmationBox.classList.remove('hidden');
+          showToast('Inquiry draft prepared');
+
+          // Trigger user's default mail client cleanly
+          window.location.href = `mailto:${COMPANY_CONFIG.contactEmail}?subject=${mailtoSubject}&body=${mailtoBody}`;
+        });
+      }
+
+      if (copyDraftBtn) {
+        copyDraftBtn.addEventListener('click', () => {
+          if (lastFormattedDraft) {
+            copyText(lastFormattedDraft, 'Formatted inquiry copied to clipboard');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
